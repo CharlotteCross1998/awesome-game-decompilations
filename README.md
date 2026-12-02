@@ -254,10 +254,14 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Test Drive Unlimited](https://github.com/testdriveupgrade/TDURE)
 - [Viva Pinata: Trouble In Paradise](https://github.com/SolarCookies/TiP-Recomp)
 
+## PlayStation 4
+- [⚠️ That's You! (native Mac/PC port)](https://github.com/007hacky007/thats-you-desktop)
+
 ## Xbox One
 - [UNDERTALE (Xbox One)](https://github.com/kittibyte/UndertaleDecomp)
 
 ## PC / Computer
+- [⚠️ Black & White 2 (native macOS recompilation)](https://github.com/007hacky007/black-and-white-2)
 - [Deltarune](https://github.com/Team-UPD/DeltaruneDecomp)
 - [⚠️ Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped)
 - [Five Nights At Freddy's](https://github.com/fr3dsp/FNaF-Decomp)
@@ -265,9 +269,15 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [⚠️ Freedom Fighters](https://github.com/kaustubhxd/ReFreedomFighters)
 - [⚠️ Gearhead Garage (native macOS recompilation)](https://github.com/007hacky007/gearhead-garage-macos-arm64)
 - [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed)
+- [⚠️ Horké léto (engine reimplementation)](https://github.com/007hacky007/horke-leto-remastered)
+- [⚠️ Kdo chce bít milionáře / Who Wants to Beat Up a Millionaire (engine reimplementation)](https://github.com/007hacky007/kdo-chce-bit-milionare)
 - [Lego Island](https://github.com/isledecomp/isle)
 - [Lego Racers](https://github.com/marijnvdwerf/lego-racers)
+- [⚠️ Mad TV (native recompilation of the DOS game)](https://github.com/007hacky007/mad-tv-upscaled)
 - [⚠️ Mickey Saves the Day 3D Adventure](https://github.com/Japabu/mickey-saves-the-day-3d-adventure)
+- [⚠️ Need for Speed: High Stakes (native macOS recompilation)](https://github.com/007hacky007/need-for-speed-4-macos-arm64)
+- [⚠️ Need for Speed: Most Wanted (native macOS recompilation)](https://github.com/007hacky007/nfs-most-wanted-macos-arm64)
+- [⚠️ Need for Speed: Porsche Unleashed (native macOS recompilation)](https://github.com/007hacky007/nfs-porsche-macos-arm64)
 - [Pizza Tower](https://github.com/femloy/OpenTower)
 - [Plants vs Zombies GOTY](https://github.com/Bamcane/re-plants-vs-zombies)
 - [SkiFree](https://github.com/yuv422/skifree_decomp)
