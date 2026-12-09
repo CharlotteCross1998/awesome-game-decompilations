@@ -275,6 +275,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Sonic the Hedgehog CD (Sonic Gems Collection/PC version)](https://git.sr.ht/~benoitren/soniccddecompilation)
 - [Space Cadet Pinball](https://github.com/k4zmu2a/SpaceCadetPinball)
 - [Touhou (PC-98)](https://github.com/nmlgc/ReC98)
+- [⚠️ Worms 2 (OpenCan, Rust port/reimplementation)](https://github.com/krazyjakee/OpenCan)
 - [Zuma Deluxe](https://github.com/alula/CircleShootApp)
 
 ## Mobile
