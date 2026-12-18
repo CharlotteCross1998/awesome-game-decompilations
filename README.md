@@ -229,6 +229,15 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Dog's Life](https://github.com/IWILLCRAFT-M0d/dogcomp)
 - [Ico](https://github.com/rossydoubleunderscore/ico-decomp)
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
+- [⚠️ R: Racing Evolution (PS2 recompilation)](https://github.com/PipeKnight/r-racing-evolution)
+- [⚠️ Sega Rally 2006 (PS2 recompilation)](https://github.com/PipeKnight/sega-rally-2006)
+- [⚠️ TOCA Race Driver 2 (PS2 recompilation)](https://github.com/PipeKnight/toca-race-driver-2)
+- [⚠️ TOCA Race Driver 3 (PS2 recompilation)](https://github.com/PipeKnight/toca-race-driver-3)
+- [⚠️ Tokyo Xtreme Racer 3 (PS2 recompilation)](https://github.com/PipeKnight/tokyo-xtreme-racer-3)
+- [⚠️ Tokyo Xtreme Racer Drift (PS2 recompilation)](https://github.com/PipeKnight/tokyo-xtreme-racer-drift)
+- [⚠️ Tokyo Xtreme Racer Drift 2 (PS2 recompilation)](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2)
+- [⚠️ Tokyo Xtreme Racer Zero (PS2 recompilation)](https://github.com/PipeKnight/tokyo-xtreme-racer-zero)
+- [⚠️ WRC: Rally Evolved (PS2 recompilation)](https://github.com/PipeKnight/wrc-rally-evolved)
 
 ## PlayStation Portable
 - [Tekken: Dark Resurrection](https://github.com/gasparegas/tkdr-recomp)
