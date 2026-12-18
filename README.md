@@ -279,6 +279,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Space Cadet Pinball](https://github.com/k4zmu2a/SpaceCadetPinball)
 - [⚠️ Su-25 Stormovik (DOS, C17 reimplementation)](https://github.com/paran01d/sturmovik)
 - [Touhou (PC-98)](https://github.com/nmlgc/ReC98)
+- [⚠️ Worms 2 (OpenCan, Rust port/reimplementation)](https://github.com/krazyjakee/OpenCan)
 - [Zuma Deluxe](https://github.com/alula/CircleShootApp)
 
 ## Mobile
