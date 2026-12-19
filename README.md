@@ -231,6 +231,8 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
 
 ## PlayStation Portable
+- [⚠️ Coded Arms](https://github.com/SaintlySinnerA1/PSPRecomp-Research/tree/main/profiles/codedarms)
+- [⚠️ Monster Hunter Freedom Unite](https://github.com/SaintlySinnerA1/PSPRecomp-Research/tree/main/profiles/mhfu)
 - [Tekken: Dark Resurrection](https://github.com/gasparegas/tkdr-recomp)
 
 ## Xbox 360
