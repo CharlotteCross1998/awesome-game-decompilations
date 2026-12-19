@@ -272,6 +272,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [⚠️ Mickey Saves the Day 3D Adventure](https://github.com/Japabu/mickey-saves-the-day-3d-adventure)
 - [Pizza Tower](https://github.com/femloy/OpenTower)
 - [Plants vs Zombies GOTY](https://github.com/Bamcane/re-plants-vs-zombies)
+- [⚠️ Project I.G.I.: I'm Going In (hybrid C11 decomp/recomp)](https://github.com/heaven-hm/project-igi-reversed)
 - [⚠️ Race Driver: GRID (DRIG engine reimplementation)](https://github.com/PipeKnight/drig-race-driver)
 - [SkiFree](https://github.com/yuv422/skifree_decomp)
 - [Sonic Generations](https://github.com/Luigi587/GenerationsDecomp)
