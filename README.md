@@ -195,6 +195,8 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 ## Nintendo 3DS
 - [Paper Mario: Sticker Star](https://github.com/darxoon/leaflitter)
 - [Super Mario 3D Land](https://github.com/3dsdecomp/redpepper)
+- [⚠️ Super Mario 3D Land (native Switch port, static recompilation)](https://github.com/starboard-nx/sm3dl-switch)
+- [⚠️ The Legend of Zelda: A Link Between Worlds (native Switch port, static recompilation)](https://github.com/starboard-nx/albw-switch)
 - [The Legend of Zelda: Ocarina of Time 3D](https://github.com/zeldaret/oot3d)
 
 ## Nintendo Wii U
