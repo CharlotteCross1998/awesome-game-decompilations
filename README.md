@@ -267,6 +267,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [⚠️ Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2)
 - [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed)
 - [Grand Theft Auto IV](https://github.com/gemini25873-dot/gta4-reversed)
+- [⚠️ Kelly Slater's Pro Surfer (KSPS-Rust, Rust reimplementation)](https://github.com/jakequicksilver9/KSPS-Rust)
 - [Lego Island](https://github.com/isledecomp/isle)
 - [Lego Racers](https://github.com/marijnvdwerf/lego-racers)
 - [⚠️ Mickey Saves the Day 3D Adventure](https://github.com/Japabu/mickey-saves-the-day-3d-adventure)
