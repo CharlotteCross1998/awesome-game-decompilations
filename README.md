@@ -229,6 +229,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Dog's Life](https://github.com/IWILLCRAFT-M0d/dogcomp)
 - [Ico](https://github.com/rossydoubleunderscore/ico-decomp)
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
+- [⚠️ Resident Evil 4](https://github.com/no-thanks-bro/resident-evil-4-decomp)
 
 ## PlayStation Portable
 - [Tekken: Dark Resurrection](https://github.com/gasparegas/tkdr-recomp)
