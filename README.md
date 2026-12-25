@@ -215,6 +215,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 
 ## PlayStation
 - [BattleTanx: Global Assault](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PS1)
+- [⚠️ Colin McRae Rally 2.0](https://github.com/FrankTheRagnetto/colin-mcrae-rally-2-decomp)
 - [Crash Bandicoot 2: Cortex Strikes Back](https://github.com/ughman/c2c)
 - [Crash Team Racing](https://github.com/CTR-tools/CTR-ModSDK)
 - [Doom PSX](https://github.com/Erick194/PSXDOOM-RE)
@@ -223,6 +224,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [LSD: Dream Emulator](https://github.com/FirecatFG/lsddecomp)
 - [MediEvil](https://github.com/medievildecompilation/medievil-decomp)
 - [Metal Gear Solid](https://github.com/FoxdieTeam/mgs_reversing)
+- [⚠️ Super Shot Soccer](https://github.com/FrankTheRagnetto/super-shot-soccer-decomp)
 
 ## PlayStation 2
 - [Crash Bandicoot: The Wrath of Cortex](https://github.com/calmsacibis995/crash-ps2)
