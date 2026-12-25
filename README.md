@@ -235,6 +235,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 
 ## Xbox 360
 - [Ace Combat 6: Fires of Liberation](https://github.com/sal063/AC6_recomp)
+- [All-Pro Football 2K8](https://github.com/AlpineStatic/Alpines2k8Recomp)
 - [Banjo-Kazooie](https://github.com/banjo360/bk360)
 - [Banjo-Kazooie Nuts and Bolts](https://github.com/masterspike52/reNut)
 - [Blue Dragon](https://github.com/zolaware/reblue)
