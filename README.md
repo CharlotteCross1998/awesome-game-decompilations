@@ -211,6 +211,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [The Legend of Zelda: Link's Awakening](https://github.com/Owen-Splat/las-decomp)
 
 ## Xbox
+- [⚠️ Halo 2](https://github.com/kirklandsig/halo2-decompiled)
 - [⚠️ Lord of the Rings; The Third Age](https://github.com/Revan67/ThirdAge-Recomp)
 
 ## PlayStation
