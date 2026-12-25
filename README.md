@@ -190,6 +190,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Wario Land: Shake It!](https://github.com/Swiftshine/wlsi)
 - [Wii Menu](https://github.com/koopthekoopa/wii-ipl)
 - [Wii Sports](https://github.com/doldecomp/ogws)
+- [⚠️ Wii Sports (100% matching, AI-assisted)](https://github.com/EliteDro2003/wii-sports-decompilation)
 - [World of Goo](https://github.com/Fancy2209/wog-wiiware)
 
 ## Nintendo 3DS
