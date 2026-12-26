@@ -226,6 +226,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 
 ## PlayStation 2
 - [Crash Bandicoot: The Wrath of Cortex](https://github.com/calmsacibis995/crash-ps2)
+- [⚠️ Devil Kings](https://github.com/no-thanks-bro/devil-kings-decomp)
 - [Dog's Life](https://github.com/IWILLCRAFT-M0d/dogcomp)
 - [Ico](https://github.com/rossydoubleunderscore/ico-decomp)
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
