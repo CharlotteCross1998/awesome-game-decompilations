@@ -283,6 +283,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Zuma Deluxe](https://github.com/alula/CircleShootApp)
 
 ## Mobile
+- [⚠️ Chronicles of the Early Tang (J2ME, Godot port)](https://github.com/xianliflc/java_port_games)
 - [Flappy Bird](https://github.com/fr3dsp/FlappyBird-Decomp)
 - [Minecraft: Pocket Edition](https://github.com/BrentDaMage/mcpe-engine)
 - [Sonic Runners](https://github.com/itsmattkc/RunnersDecomp)
