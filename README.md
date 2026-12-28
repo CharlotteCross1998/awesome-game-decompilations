@@ -564,3 +564,6 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Yakuza](https://github.com/hamzaxx370/ogre-decomp)
 - [Ys VI](https://github.com/GrantBenR/YsViDecomp)
 - [Yu-Gi-Oh! Reshef of Destruction](https://github.com/shinny456/ygodm8)
+
+## Tools & Hubs
+- [PortVerdict](https://portverdict.com/) 
