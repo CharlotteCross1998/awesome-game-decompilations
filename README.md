@@ -286,6 +286,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [⚠️ Chronicles of the Early Tang (J2ME, Godot port)](https://github.com/xianliflc/java_port_games)
 - [Flappy Bird](https://github.com/fr3dsp/FlappyBird-Decomp)
 - [Minecraft: Pocket Edition](https://github.com/BrentDaMage/mcpe-engine)
+- [⚠️ Netherworld Chronicle (J2ME, Godot port)](https://github.com/xianliflc/java_port_games)
 - [Sonic Runners](https://github.com/itsmattkc/RunnersDecomp)
 - [Sonic the Hedgehog 1 & 2 (Mobile)](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation)
 - [Sonic the Hedgehog 4 - Episode 1 (Windows Phone)](https://github.com/fr3dsp/Sonic4Ep1-Decomp)
