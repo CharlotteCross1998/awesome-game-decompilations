@@ -82,6 +82,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Pokémon Snap](https://github.com/ethteck/pokemonsnap)
 - [Pokémon Stadium](https://github.com/pret/pokestadium)
 - [Pokémon Stadium 2](https://github.com/pret/pokestadiumgs)
+- [⚠️ Resident Evil 2](https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp)
 - [Ridge Racer 64](https://github.com/jvicu2001/rr64-decomp)
 - //[Snowboard Kids](https://github.com/sonicdcer/sk)
 - [Snowboard Kids 2](https://github.com/cdlewis/snowboardkids2-decomp)
@@ -128,6 +129,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Mario Party 4](https://github.com/mariopartyrd/marioparty4)
 - [Mario Party 5](https://github.com/mariopartyrd/marioparty5)
 - [Mario Party 6](https://github.com/mariopartyrd/marioparty6)
+- [⚠️ Medal of Honor: Rising Sun](https://github.com/lifewillbeokay/moh-rising-sun)
 - [Metroid Prime](https://github.com/primedecomp/prime)
 - [Metroid Prime 2](https://github.com/primedecomp/echoes)
 - [Paper Mario: The Thousand-Year Door](https://github.com/doldecomp/ttyd)
@@ -190,11 +192,14 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Wario Land: Shake It!](https://github.com/Swiftshine/wlsi)
 - [Wii Menu](https://github.com/koopthekoopa/wii-ipl)
 - [Wii Sports](https://github.com/doldecomp/ogws)
+- [⚠️ Wii Sports (100% matching, AI-assisted)](https://github.com/EliteDro2003/wii-sports-decompilation)
 - [World of Goo](https://github.com/Fancy2209/wog-wiiware)
 
 ## Nintendo 3DS
 - [Paper Mario: Sticker Star](https://github.com/darxoon/leaflitter)
 - [Super Mario 3D Land](https://github.com/3dsdecomp/redpepper)
+- [⚠️ Super Mario 3D Land (native Switch port, static recompilation)](https://github.com/starboard-nx/sm3dl-switch)
+- [⚠️ The Legend of Zelda: A Link Between Worlds (native Switch port, static recompilation)](https://github.com/starboard-nx/albw-switch)
 - [The Legend of Zelda: Ocarina of Time 3D](https://github.com/zeldaret/oot3d)
 
 ## Nintendo Wii U
@@ -215,6 +220,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 
 ## PlayStation
 - [BattleTanx: Global Assault](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PS1)
+- [⚠️ Colin McRae Rally 2.0](https://github.com/the151universe/colin-mcrae-rally-2-decomp)
 - [Crash Bandicoot 2: Cortex Strikes Back](https://github.com/ughman/c2c)
 - [Crash Team Racing](https://github.com/CTR-tools/CTR-ModSDK)
 - [Doom PSX](https://github.com/Erick194/PSXDOOM-RE)
@@ -223,10 +229,13 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [LSD: Dream Emulator](https://github.com/FirecatFG/lsddecomp)
 - [MediEvil](https://github.com/medievildecompilation/medievil-decomp)
 - [Metal Gear Solid](https://github.com/FoxdieTeam/mgs_reversing)
+- [⚠️ Super Shot Soccer](https://github.com/the151universe/super-shot-soccer-decomp)
 
 ## PlayStation 2
 - [Crash Bandicoot: The Wrath of Cortex](https://github.com/calmsacibis995/crash-ps2)
+- [⚠️ Devil Kings](https://github.com/no-thanks-bro/devil-kings-decomp)
 - [Dog's Life](https://github.com/IWILLCRAFT-M0d/dogcomp)
+- [⚠️ God Hand](https://github.com/no-thanks-bro/god-hand-decomp)
 - [Ico](https://github.com/rossydoubleunderscore/ico-decomp)
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
 - [⚠️ R: Racing Evolution (PS2 recompilation)](https://github.com/PipeKnight/r-racing-evolution)
@@ -238,12 +247,17 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [⚠️ Tokyo Xtreme Racer Drift 2 (PS2 recompilation)](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2)
 - [⚠️ Tokyo Xtreme Racer Zero (PS2 recompilation)](https://github.com/PipeKnight/tokyo-xtreme-racer-zero)
 - [⚠️ WRC: Rally Evolved (PS2 recompilation)](https://github.com/PipeKnight/wrc-rally-evolved)
+- [⚠️ Resident Evil 4](https://github.com/no-thanks-bro/resident-evil-4-decomp)
+- [⚠️ Samurai Warriors 2](https://github.com/no-thanks-bro/samurai-warriors-2-decomp)
 
 ## PlayStation Portable
+- [⚠️ Coded Arms](https://github.com/SaintlySinnerA1/PSPRecomp-Research/tree/main/profiles/codedarms)
+- [⚠️ Monster Hunter Freedom Unite](https://github.com/SaintlySinnerA1/PSPRecomp-Research/tree/main/profiles/mhfu)
 - [Tekken: Dark Resurrection](https://github.com/gasparegas/tkdr-recomp)
 
 ## Xbox 360
 - [Ace Combat 6: Fires of Liberation](https://github.com/sal063/AC6_recomp)
+- [All-Pro Football 2K8](https://github.com/AlpineStatic/Alpines2k8Recomp)
 - [Banjo-Kazooie](https://github.com/banjo360/bk360)
 - [Banjo-Kazooie Nuts and Bolts](https://github.com/masterspike52/reNut)
 - [Blue Dragon](https://github.com/zolaware/reblue)
@@ -269,21 +283,31 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 ## PC / Computer
 - [Deltarune](https://github.com/Team-UPD/DeltaruneDecomp)
 - [⚠️ Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped)
+- [⚠️ Dreamfall: The Longest Journey (native macOS recompilation)](https://github.com/ivan-nekrasov/dreamfall-recomp)
+- [Europa 1400: The Guild](https://github.com/maci0/guild-rebrew)
 - [Five Nights At Freddy's](https://github.com/fr3dsp/FNaF-Decomp)
 - [Five Nights At Freddy's 2](https://github.com/fr3dsp/FNaF-2-Decomp)
 - [⚠️ Freedom Fighters](https://github.com/kaustubhxd/ReFreedomFighters)
 - [⚠️ Gearhead Garage (native macOS recompilation)](https://github.com/007hacky007/gearhead-garage-macos-arm64)
+- [⚠️ Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2)
 - [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed)
+- [Grand Theft Auto IV](https://github.com/gemini25873-dot/gta4-reversed)
+- [Holiday Island](https://github.com/maci0/holidaydecomp)
+- [⚠️ Kelly Slater's Pro Surfer (KSPS-Rust, Rust reimplementation)](https://github.com/jakequicksilver9/KSPS-Rust)
+- [⚠️ Lego Batman: The Videogame (2008, Windows)](https://github.com/wasdhjklxyz/lb1)
 - [Lego Island](https://github.com/isledecomp/isle)
 - [Lego Racers](https://github.com/marijnvdwerf/lego-racers)
 - [⚠️ Mickey Saves the Day 3D Adventure](https://github.com/Japabu/mickey-saves-the-day-3d-adventure)
 - [Pizza Tower](https://github.com/femloy/OpenTower)
 - [Plants vs Zombies GOTY](https://github.com/Bamcane/re-plants-vs-zombies)
+- [⚠️ Race Driver: GRID (DRIG engine reimplementation)](https://github.com/PipeKnight/drig-race-driver)
 - [SkiFree](https://github.com/yuv422/skifree_decomp)
 - [Sonic Generations](https://github.com/Luigi587/GenerationsDecomp)
 - [Sonic the Hedgehog CD (Sonic Gems Collection/PC version)](https://git.sr.ht/~benoitren/soniccddecompilation)
 - [Space Cadet Pinball](https://github.com/k4zmu2a/SpaceCadetPinball)
+- [⚠️ Su-25 Stormovik (DOS, C17 reimplementation)](https://github.com/paran01d/sturmovik)
 - [Touhou (PC-98)](https://github.com/nmlgc/ReC98)
+- [⚠️ Worms 2 (OpenCan, Rust port/reimplementation)](https://github.com/krazyjakee/OpenCan)
 - [Zuma Deluxe](https://github.com/alula/CircleShootApp)
 
 ## Mobile
@@ -438,7 +462,6 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Legacy of Kain: Soul Reaver](https://github.com/fmil95/soul-re)
 - [Legend of Dragoon](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains)
 - [Legend of Legaia](https://github.com/dacodechick/legaia-decomp)
-- [⚠️ LEGO Batman: The Videogame](https://github.com/wasdhjklxyz/lbtvg)
 - [Lego Battles](https://github.com/LiruJ/Lego-Battles-Decomp)
 - [Lego Creator Knights Kingdom](https://github.com/DavidGrice/knightskingdom)
 - [Lego Star Wars III: The Clone Wars](https://github.com/ThePlayerRolo/LegoCloneWarsWii)
