@@ -82,6 +82,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Pokémon Snap](https://github.com/ethteck/pokemonsnap)
 - [Pokémon Stadium](https://github.com/pret/pokestadium)
 - [Pokémon Stadium 2](https://github.com/pret/pokestadiumgs)
+- [⚠️ Resident Evil 2](https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp)
 - [Ridge Racer 64](https://github.com/jvicu2001/rr64-decomp)
 - //[Snowboard Kids](https://github.com/sonicdcer/sk)
 - [Snowboard Kids 2](https://github.com/cdlewis/snowboardkids2-decomp)
