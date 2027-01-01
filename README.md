@@ -271,7 +271,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Lego Island](https://github.com/isledecomp/isle)
 - [Lego Racers](https://github.com/marijnvdwerf/lego-racers)
 - [⚠️ Mickey Saves the Day 3D Adventure](https://github.com/Japabu/mickey-saves-the-day-3d-adventure)
-- [Pizza Tower](https://github.com/femloy/OpenTower)
+- [Pizza Tower](https://github.com/setupwitch/Pizza-Tower-EXtracted)
 - [Plants vs Zombies GOTY](https://github.com/Bamcane/re-plants-vs-zombies)
 - [⚠️ Race Driver: GRID (DRIG engine reimplementation)](https://github.com/PipeKnight/drig-race-driver)
 - [SkiFree](https://github.com/yuv422/skifree_decomp)
