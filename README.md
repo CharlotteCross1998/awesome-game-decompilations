@@ -227,6 +227,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 ## PlayStation 2
 - [Crash Bandicoot: The Wrath of Cortex](https://github.com/calmsacibis995/crash-ps2)
 - [Dog's Life](https://github.com/IWILLCRAFT-M0d/dogcomp)
+- [⚠️ God Hand](https://github.com/no-thanks-bro/god-hand-decomp)
 - [Ico](https://github.com/rossydoubleunderscore/ico-decomp)
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
 
@@ -260,6 +261,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 ## PC / Computer
 - [Deltarune](https://github.com/Team-UPD/DeltaruneDecomp)
 - [⚠️ Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped)
+- [⚠️ Dreamfall: The Longest Journey (native macOS recompilation)](https://github.com/ivan-nekrasov/dreamfall-recomp)
 - [Europa 1400: The Guild](https://github.com/maci0/guild-rebrew)
 - [Five Nights At Freddy's](https://github.com/fr3dsp/FNaF-Decomp)
 - [Five Nights At Freddy's 2](https://github.com/fr3dsp/FNaF-2-Decomp)
