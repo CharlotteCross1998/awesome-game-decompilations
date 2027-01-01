@@ -236,6 +236,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Ico](https://github.com/rossydoubleunderscore/ico-decomp)
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
 - [⚠️ Resident Evil 4](https://github.com/no-thanks-bro/resident-evil-4-decomp)
+- [⚠️ Samurai Warriors 2](https://github.com/no-thanks-bro/samurai-warriors-2-decomp)
 
 ## PlayStation Portable
 - [Tekken: Dark Resurrection](https://github.com/gasparegas/tkdr-recomp)
