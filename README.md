@@ -128,6 +128,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Mario Party 4](https://github.com/mariopartyrd/marioparty4)
 - [Mario Party 5](https://github.com/mariopartyrd/marioparty5)
 - [Mario Party 6](https://github.com/mariopartyrd/marioparty6)
+- [⚠️ Medal of Honor: Rising Sun](https://github.com/lifewillbeokay/moh-rising-sun)
 - [Metroid Prime](https://github.com/primedecomp/prime)
 - [Metroid Prime 2](https://github.com/primedecomp/echoes)
 - [Paper Mario: The Thousand-Year Door](https://github.com/doldecomp/ttyd)
