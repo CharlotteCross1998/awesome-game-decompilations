@@ -128,6 +128,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Mario Party 4](https://github.com/mariopartyrd/marioparty4)
 - [Mario Party 5](https://github.com/mariopartyrd/marioparty5)
 - [Mario Party 6](https://github.com/mariopartyrd/marioparty6)
+- [⚠️ Medal of Honor: Rising Sun](https://github.com/lifewillbeokay/moh-rising-sun)
 - [Metroid Prime](https://github.com/primedecomp/prime)
 - [Metroid Prime 2](https://github.com/primedecomp/echoes)
 - [Paper Mario: The Thousand-Year Door](https://github.com/doldecomp/ttyd)
@@ -190,6 +191,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [Wario Land: Shake It!](https://github.com/Swiftshine/wlsi)
 - [Wii Menu](https://github.com/koopthekoopa/wii-ipl)
 - [Wii Sports](https://github.com/doldecomp/ogws)
+- [⚠️ Wii Sports (100% matching, AI-assisted)](https://github.com/EliteDro2003/wii-sports-decompilation)
 - [World of Goo](https://github.com/Fancy2209/wog-wiiware)
 
 ## Nintendo 3DS
@@ -215,6 +217,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 
 ## PlayStation
 - [BattleTanx: Global Assault](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PS1)
+- [⚠️ Colin McRae Rally 2.0](https://github.com/the151universe/colin-mcrae-rally-2-decomp)
 - [Crash Bandicoot 2: Cortex Strikes Back](https://github.com/ughman/c2c)
 - [Crash Team Racing](https://github.com/CTR-tools/CTR-ModSDK)
 - [Doom PSX](https://github.com/Erick194/PSXDOOM-RE)
@@ -223,18 +226,24 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [LSD: Dream Emulator](https://github.com/FirecatFG/lsddecomp)
 - [MediEvil](https://github.com/medievildecompilation/medievil-decomp)
 - [Metal Gear Solid](https://github.com/FoxdieTeam/mgs_reversing)
+- [⚠️ Super Shot Soccer](https://github.com/the151universe/super-shot-soccer-decomp)
 
 ## PlayStation 2
 - [Crash Bandicoot: The Wrath of Cortex](https://github.com/calmsacibis995/crash-ps2)
+- [⚠️ Devil Kings](https://github.com/no-thanks-bro/devil-kings-decomp)
 - [Dog's Life](https://github.com/IWILLCRAFT-M0d/dogcomp)
+- [⚠️ God Hand](https://github.com/no-thanks-bro/god-hand-decomp)
 - [Ico](https://github.com/rossydoubleunderscore/ico-decomp)
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
+- [⚠️ Resident Evil 4](https://github.com/no-thanks-bro/resident-evil-4-decomp)
+- [⚠️ Samurai Warriors 2](https://github.com/no-thanks-bro/samurai-warriors-2-decomp)
 
 ## PlayStation Portable
 - [Tekken: Dark Resurrection](https://github.com/gasparegas/tkdr-recomp)
 
 ## Xbox 360
 - [Ace Combat 6: Fires of Liberation](https://github.com/sal063/AC6_recomp)
+- [All-Pro Football 2K8](https://github.com/AlpineStatic/Alpines2k8Recomp)
 - [Banjo-Kazooie](https://github.com/banjo360/bk360)
 - [Banjo-Kazooie Nuts and Bolts](https://github.com/masterspike52/reNut)
 - [Blue Dragon](https://github.com/zolaware/reblue)
@@ -260,6 +269,8 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 ## PC / Computer
 - [Deltarune](https://github.com/Team-UPD/DeltaruneDecomp)
 - [⚠️ Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped)
+- [⚠️ Dreamfall: The Longest Journey (native macOS recompilation)](https://github.com/ivan-nekrasov/dreamfall-recomp)
+- [Europa 1400: The Guild](https://github.com/maci0/guild-rebrew)
 - [Five Nights At Freddy's](https://github.com/fr3dsp/FNaF-Decomp)
 - [Five Nights At Freddy's 2](https://github.com/fr3dsp/FNaF-2-Decomp)
 - [⚠️ Freedom Fighters](https://github.com/kaustubhxd/ReFreedomFighters)
@@ -267,6 +278,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [⚠️ Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2)
 - [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed)
 - [Grand Theft Auto IV](https://github.com/gemini25873-dot/gta4-reversed)
+- [Holiday Island](https://github.com/maci0/holidaydecomp)
 - [⚠️ Kelly Slater's Pro Surfer (KSPS-Rust, Rust reimplementation)](https://github.com/jakequicksilver9/KSPS-Rust)
 - [Lego Island](https://github.com/isledecomp/isle)
 - [Lego Racers](https://github.com/marijnvdwerf/lego-racers)
