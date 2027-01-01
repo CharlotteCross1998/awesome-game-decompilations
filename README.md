@@ -235,6 +235,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [⚠️ God Hand](https://github.com/no-thanks-bro/god-hand-decomp)
 - [Ico](https://github.com/rossydoubleunderscore/ico-decomp)
 - [Kingdom Hearts](https://github.com/ethteck/kh1)
+- [⚠️ Resident Evil 4](https://github.com/no-thanks-bro/resident-evil-4-decomp)
 
 ## PlayStation Portable
 - [Tekken: Dark Resurrection](https://github.com/gasparegas/tkdr-recomp)
