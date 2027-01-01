@@ -242,6 +242,8 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 - [⚠️ Samurai Warriors 2](https://github.com/no-thanks-bro/samurai-warriors-2-decomp)
 
 ## PlayStation Portable
+- [⚠️ Coded Arms](https://github.com/SaintlySinnerA1/PSPRecomp-Research/tree/main/profiles/codedarms)
+- [⚠️ Monster Hunter Freedom Unite](https://github.com/SaintlySinnerA1/PSPRecomp-Research/tree/main/profiles/mhfu)
 - [Tekken: Dark Resurrection](https://github.com/gasparegas/tkdr-recomp)
 
 ## Xbox 360
