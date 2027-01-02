@@ -285,6 +285,7 @@ Discussion: https://github.com/CharlotteCross1998/awesome-game-decompilations/di
 ## Mobile
 - [⚠️ Chronicles of the Early Tang (J2ME, Godot port)](https://github.com/xianliflc/java_port_games)
 - [Flappy Bird](https://github.com/fr3dsp/FlappyBird-Decomp)
+- [⚠️ Hammer of the War God (J2ME, Godot port)](https://github.com/xianliflc/java_port_games)
 - [Minecraft: Pocket Edition](https://github.com/BrentDaMage/mcpe-engine)
 - [⚠️ Netherworld Chronicle (J2ME, Godot port)](https://github.com/xianliflc/java_port_games)
 - [Sonic Runners](https://github.com/itsmattkc/RunnersDecomp)
